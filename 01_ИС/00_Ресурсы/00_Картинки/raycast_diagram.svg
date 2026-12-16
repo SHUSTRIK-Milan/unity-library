@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="518" rx="24" fill="#f7f9fc" stroke="#d5dde8" stroke-width="2"/>
+
+  <!-- Камера / начало луча -->
+  <circle cx="140" cy="310" r="16" fill="#1e293b"/>
+  <circle cx="140" cy="310" r="6" fill="#f8fafc"/>
+  <text x="52" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#1e293b">Camera</text>
+  <text x="52" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#475569">(origin)</text>
+
+  <!-- Луч -->
+  <line x1="156" y1="310" x2="846" y2="272" stroke="#16a34a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="780" y1="276" x2="852" y2="272" stroke="#16a34a" stroke-width="6" marker-end="url(#arrow-green)"/>
+  <text x="380" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#15803d">Луч (Ray)</text>
+  <text x="380" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#475569">direction</text>
+
+  <!-- Куб -->
+  <polygon points="860,190 905,150 1095,150 1050,190" fill="#cbd5e1" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="1050,190 1095,150 1095,380 1050,420" fill="#64748b" stroke="#475569" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="860" y="190" width="190" height="230" fill="#94a3b8" stroke="#475569" stroke-width="4"/>
+  <text x="925" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" fill="#0f172a">Cube</text>
+  <text x="900" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#1e293b">Box Collider</text>
+
+  <!-- Точка попадания -->
+  <circle cx="860" cy="272" r="11" fill="#ef4444" stroke="#ffffff" stroke-width="3"/>
+  <line x1="860" y1="272" x2="760" y2="188" stroke="#ef4444" stroke-width="2"/>
+  <text x="662" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#dc2626">hit.point</text>
+
+  <!-- Нормаль -->
+  <line x1="860" y1="272" x2="738" y2="168" stroke="#2563eb" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+  <text x="610" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#1d4ed8">hit.normal</text>
+
+  <!-- Дистанция -->
+  <line x1="140" y1="472" x2="860" y2="472" stroke="#475569" stroke-width="3"/>
+  <line x1="140" y1="460" x2="140" y2="484" stroke="#475569" stroke-width="3"/>
+  <line x1="860" y1="460" x2="860" y2="484" stroke="#475569" stroke-width="3"/>
+  <text x="430" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#334155">hit.distance</text>
+
+  <!-- Подпись про коллайдер -->
+  <text x="900" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#475569">hit.collider</text>
+</svg>

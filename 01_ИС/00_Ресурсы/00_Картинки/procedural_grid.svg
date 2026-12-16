@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+  <rect x="1" y="1" width="1118" height="618" rx="24" fill="#f7f9fc" stroke="#d5dde8" stroke-width="2"/>
+  <text x="40" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#1e293b">Генерация уровня по сетке</text>
+  <line x1='200' y1='84' x2='265' y2='84' stroke='#475569' stroke-width='2'/>
+  <line x1='200' y1='76' x2='200' y2='92' stroke='#475569' stroke-width='2'/>
+  <line x1='265' y1='76' x2='265' y2='92' stroke='#475569' stroke-width='2'/>
+  <text x='283' y='90' font-family='Segoe UI, Arial, sans-serif' font-size='18' fill='#334155'>cellSize — размер одной клетки</text>
+  <text x='232.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>0</text>
+  <text x='297.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>1</text>
+  <text x='362.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>2</text>
+  <text x='427.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>3</text>
+  <text x='492.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>4</text>
+  <text x='557.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>5</text>
+  <text x='622.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>6</text>
+  <text x='687.5' y='116' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>7</text>
+  <text x='178' y='167.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>0</text>
+  <text x='178' y='232.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>1</text>
+  <text x='178' y='297.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>2</text>
+  <text x='178' y='362.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>3</text>
+  <text x='178' y='427.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>4</text>
+  <text x='178' y='492.5' text-anchor='end' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#64748b'>5</text>
+  <rect x='200' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='330' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='395' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='460' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='525' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='590' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='655' y='130' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='200' y='195' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='278' y='208' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='283' y1='213' x2='312' y2='242' stroke='#b45309' stroke-width='2'/>
+  <line x1='312' y1='213' x2='283' y2='242' stroke='#b45309' stroke-width='2'/>
+  <rect x='330' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='395' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='460' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='525' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='590' y='195' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='603' y='208' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='608' y1='213' x2='637' y2='242' stroke='#b45309' stroke-width='2'/>
+  <line x1='637' y1='213' x2='608' y2='242' stroke='#b45309' stroke-width='2'/>
+  <rect x='655' y='195' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='200' y='260' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='260' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='330' y='260' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='343' y='273' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='348' y1='278' x2='377' y2='307' stroke='#b45309' stroke-width='2'/>
+  <line x1='377' y1='278' x2='348' y2='307' stroke='#b45309' stroke-width='2'/>
+  <rect x='395' y='260' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='460' y='260' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='525' y='260' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='590' y='260' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='655' y='260' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='200' y='325' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='325' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='330' y='325' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='395' y='325' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='460' y='325' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='525' y='325' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='590' y='325' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='603' y='338' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='608' y1='343' x2='637' y2='372' stroke='#b45309' stroke-width='2'/>
+  <line x1='637' y1='343' x2='608' y2='372' stroke='#b45309' stroke-width='2'/>
+  <rect x='655' y='325' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='200' y='390' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='390' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='278' y='403' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='283' y1='408' x2='312' y2='437' stroke='#b45309' stroke-width='2'/>
+  <line x1='312' y1='408' x2='283' y2='437' stroke='#b45309' stroke-width='2'/>
+  <rect x='330' y='390' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='343' y='403' width='39' height='39' rx='6' fill='#f59e0b' stroke='#b45309' stroke-width='3'/>
+  <line x1='348' y1='408' x2='377' y2='437' stroke='#b45309' stroke-width='2'/>
+  <line x1='377' y1='408' x2='348' y2='437' stroke='#b45309' stroke-width='2'/>
+  <rect x='395' y='390' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='460' y='390' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='525' y='390' width='65' height='65' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <rect x='590' y='390' width='65' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='655' y='390' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='200' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='265' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='330' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='395' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='460' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='525' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='590' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <rect x='655' y='455' width='65' height='65' fill='#334155' stroke='#1e293b' stroke-width='2'/>
+  <line x1='200' y1='554' x2='720' y2='554' stroke='#475569' stroke-width='2'/>
+  <line x1='200' y1='546' x2='200' y2='562' stroke='#475569' stroke-width='2'/>
+  <line x1='720' y1='546' x2='720' y2='562' stroke='#475569' stroke-width='2'/>
+  <text x='460' y='584' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='19' font-weight='600' fill='#334155'>width = 8</text>
+  <line x1='760' y1='130' x2='760' y2='520' stroke='#475569' stroke-width='2'/>
+  <line x1='752' y1='130' x2='768' y2='130' stroke='#475569' stroke-width='2'/>
+  <line x1='752' y1='520' x2='768' y2='520' stroke='#475569' stroke-width='2'/>
+  <text x='776' y='317' font-family='Segoe UI, Arial, sans-serif' font-size='19' font-weight='600' fill='#334155'>height = 6</text>
+  <text x='776' y='343' font-family='Consolas, Menlo, monospace' font-size='15' fill='#64748b'>x * cellSize,</text>
+  <text x='776' y='363' font-family='Consolas, Menlo, monospace' font-size='15' fill='#64748b'>z * cellSize</text>
+  <line x1='780' y1='330' x2='492.5' y2='357.5' stroke='#15803d' stroke-width='2' stroke-dasharray='5 5'/>
+  <text x='786' y='334' font-family='Segoe UI, Arial, sans-serif' font-size='18' font-weight='600' fill='#15803d'>свободная зона 3×3</text>
+  <rect x='776' y='130+12' width='20' height='20' fill='#334155'/>
+  <text x='806' y='159' font-family='Segoe UI, Arial, sans-serif' font-size='17' fill='#334155'>край — стена</text>
+  <rect x='776' y='130+44' width='20' height='20' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <text x='806' y='191' font-family='Segoe UI, Arial, sans-serif' font-size='17' fill='#334155'>пол</text>
+  <rect x='776' y='130+76' width='20' height='20' rx='4' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <text x='806' y='223' font-family='Segoe UI, Arial, sans-serif' font-size='17' fill='#334155'>препятствие</text>
+  <rect x='776' y='130+108' width='20' height='20' fill='#bbf7d0' stroke='#4b9b6b' stroke-width='2'/>
+  <text x='806' y='255' font-family='Segoe UI, Arial, sans-serif' font-size='17' fill='#334155'>центр без препятствий</text>
+  <text x='362.5' y='252' text-anchor='middle' font-family='Consolas, Menlo, monospace' font-size='13' fill='#b45309'>(2, 2)</text>
+</svg>

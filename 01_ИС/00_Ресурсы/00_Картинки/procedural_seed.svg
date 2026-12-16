@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430">
+  <rect x="1" y="1" width="1178" height="428" rx="24" fill="#f7f9fc" stroke="#d5dde8" stroke-width="2"/>
+  <rect x='30' y='25' width='340' height='380' rx='16' fill='#ffffff' stroke='#cbd5e1' stroke-width='2'/>
+  <text x='200' y='63' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='20' font-weight='700' fill='#1e293b'>Запуск 1</text>
+  <text x='200' y='93' text-anchor='middle' font-family='Consolas, Menlo, monospace' font-size='18' fill='#334155'>seed = 12345</text>
+  <rect x='100' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='140' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='180' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='220' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='260' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='100' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='140' y='157' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='180' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='220' y='157' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='260' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='100' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='140' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='180' y='197' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='220' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='260' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='100' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='140' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='180' y='237' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='220' y='237' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='260' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='100' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='140' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='180' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='220' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='260' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <text x='200' y='375' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#475569'>Одинаковый seed → одинаковый уровень</text>
+  <rect x='420' y='25' width='340' height='380' rx='16' fill='#ffffff' stroke='#cbd5e1' stroke-width='2'/>
+  <text x='590' y='63' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='20' font-weight='700' fill='#1e293b'>Запуск 2 — seed тот же</text>
+  <text x='590' y='93' text-anchor='middle' font-family='Consolas, Menlo, monospace' font-size='18' fill='#334155'>seed = 12345</text>
+  <rect x='490' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='530' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='570' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='610' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='650' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='490' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='530' y='157' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='570' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='610' y='157' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='650' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='490' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='530' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='570' y='197' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='610' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='650' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='490' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='530' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='570' y='237' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='610' y='237' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='650' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='490' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='530' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='570' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='610' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='650' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <text x='590' y='375' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#475569'>Одинаковый seed → одинаковый уровень</text>
+  <rect x='810' y='25' width='340' height='380' rx='16' fill='#ffffff' stroke='#cbd5e1' stroke-width='2'/>
+  <text x='980' y='63' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='20' font-weight='700' fill='#1e293b'>Запуск 3 — seed другой</text>
+  <text x='980' y='93' text-anchor='middle' font-family='Consolas, Menlo, monospace' font-size='18' fill='#334155'>seed = 54321</text>
+  <rect x='880' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='920' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='960' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1000' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1040' y='117' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='880' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='920' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='960' y='157' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='1000' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1040' y='157' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='880' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='920' y='197' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='960' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1000' y='197' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='1040' y='197' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='880' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='920' y='237' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='960' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1000' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='1040' y='237' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='880' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='920' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <rect x='960' y='277' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='1000' y='277' width='40' height='40' fill='#f59e0b' stroke='#b45309' stroke-width='2'/>
+  <rect x='1040' y='277' width='40' height='40' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2'/>
+  <text x='980' y='375' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='16' fill='#475569'>Другой seed → другой уровень</text>
+  <text x="395" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#16a34a">=</text>
+  <text x="785" y="230" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#dc2626">≠</text>
+</svg>
